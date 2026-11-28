@@ -1,1 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>シンプル・ポモドーロタイマー</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>ポモドーロタイマー</h1>
+    <p id="status-label" class="status work">作業タイム（25分）</p>
+    <div id="timer-display" class="timer">25:00</div>
+    
+    <div class="controls">
+      <button id="start-btn">スタート</button>
+      <button id="pause-btn">一時停止</button>
+      <button id="reset-btn">リセット</button>
+    </div>
 
+    <div class="mode-switch">
+      <button id="work-mode-btn" class="active">作業 (25分)</button>
+      <button id="break-mode-btn">休憩 (5分)</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
